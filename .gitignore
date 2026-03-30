@@ -1,0 +1,7 @@
+*.log
+*.json
+*.tmp
+.DS_Store
+.env
+*.bak
+~*
